@@ -4,7 +4,7 @@ Solution: Most likely you are using an older version of R. Check the version of 
 
 * "Warning: Error in winDialog: winDialog() cannot be used non-interactively" 
 
-Solution: Most likely, you are trying to run IDEAR.rmd by clicking "Run Document" from RStudio. To start IDEAR, you should not run IDEAR.rmd directly. You should source "Run-IDEAR.r" instead.
+Solution: Most likely you are trying to run IDEAR.rmd by clicking "Run Document" from RStudio. To start IDEAR, you should not run IDEAR.rmd directly. You should source "Run-IDEAR.r" instead.
 
 * "Error in sys.frame(1) : not that many frames on the stack"
 
