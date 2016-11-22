@@ -1,9 +1,6 @@
-; Date of release
-: 11/23/2016
-; What have been released
-: Interactive Data Exploration, Analysis, and Reporting (IDEAR) in R: v 0.11
-; Where to get the release:
-: https://github.com/Azure/Azure-TDSP-Utilities/tree/master/DataScienceUtilities/DataReport-Utils 
+; Date of release : 11/23/2016
+; What have been released : Interactive Data Exploration, Analysis, and Reporting (IDEAR) in R: v 0.11
+; Where to get the release : https://github.com/Azure/Azure-TDSP-Utilities/tree/master/DataScienceUtilities/DataReport-Utils 
 
 What’s new in this release:
 New features
