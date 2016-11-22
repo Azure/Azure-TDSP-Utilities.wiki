@@ -1,29 +1,27 @@
-* Date of release 
+* Date of release: 
   11/23/2016
-* Content of release
+* Content of release:
   Interactive Data Exploration, Analysis, and Reporting (IDEAR) in R
-* Released version
+* Released version:
   0.11
-* Where to get the release
+* Where to get the release:
  [https://github.com/Azure/Azure-TDSP-Utilities/tree/master/DataScienceUtilities/DataReport-Utils](https://github.com/Azure/Azure-TDSP-Utilities/tree/master/DataScienceUtilities/DataReport-Utils )
 
-What’s new in this release:
-New features
- Generate time features automatically (year, month, day, day of week etc.) for DataTime columns in the dataset. You need to annotate the DateTime column in yaml file with a new entry. For example:
+* New features
+** Generate time features automatically (year, month, day, day of week etc.) for DataTime columns in the dataset. You need to annotate the DateTime column in yaml file with a new entry. For example:
   DateTimeColumns: 
  	Example_DateTimeColumn: "%Y-%m-%d %H:%M:%S" 
-ii.	Auto-detect the auto generated time features as categorical or numerical
-iii.	Sort categorical variables by factor frequency in barplot
-iv.	Sort categorical variables by factor frequency in piechart
-•	Enhanced features
-i.	Updated the generated html report file path to make it work in R tools for Visual Studio
-ii.	Unified code style
+** Auto-detect the auto generated time features as categorical or numerical
+** Sort categorical variables by factor frequency in barplot
+** Sort categorical variables by factor frequency in piechart
+* Enhanced features
+** Updated the generated html report file path to make it work in R tools for Visual Studio
+** Unified code style
 
-5.	Related releases:
-•	TDSP Project Template:
+* Related releases:
+**	TDSP Project Template:
 https://github.com/Azure/Azure-TDSP-ProjectTemplate
-•	TDSP Instructions:
+**	TDSP Instructions:
 https://github.com/Azure/Microsoft-TDSP
-•	TDSP AMAR Utilities 
+**	TDSP AMAR Utilities 
 https://github.com/Azure/Azure-TDSP-Utilities/blob/master/DataScienceUtilities/Modeling
-
