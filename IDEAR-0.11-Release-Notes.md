@@ -1,17 +1,21 @@
 **Date of release**
+
   11/23/2016
 
-* Content of release:
+**Content of release**
+
   Interactive Data Exploration, Analysis, and Reporting (IDEAR) in R
 
-* Released version:
+**Released version**
+
   0.11
 
-* Where to get the release:
+**Where to get the release**
  [https://github.com/Azure/Azure-TDSP-Utilities/tree/master/DataScienceUtilities/DataReport-Utils](https://github.com/Azure/Azure-TDSP-Utilities/tree/master/DataScienceUtilities/DataReport-Utils )
 
-** New features**
-** Generate time features automatically (year, month, day, day of week etc.) for DataTime columns in the dataset. You need to annotate the DateTime column in yaml file with a new entry. For example:
+**New features**
+
+*** Generate time features automatically (year, month, day, day of week etc.) for DataTime columns in the dataset. You need to annotate the DateTime column in yaml file with a new entry. For example:
   DateTimeColumns: 
  	Example_DateTimeColumn: "%Y-%m-%d %H:%M:%S" 
 ** Auto-detect the auto generated time features as categorical or numerical
