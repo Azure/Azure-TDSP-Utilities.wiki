@@ -12,11 +12,11 @@
 
 **New features**
 
-***Generate time features automatically (year, month, day, day of week etc.) for DataTime columns in the dataset. You need to annotate the DateTime column in yaml file with a new entry. For example:
+* Generate time features automatically (year, month, day, day of week etc.) for DataTime columns in the dataset. You need to annotate the DateTime column in yaml file with a new entry. For example:
 DateTimeColumns: Example_DateTimeColumn: "%Y-%m-%d %H:%M:%S" 
-***Auto-detect the auto generated time features as categorical or numerical
-***Sort categorical variables by factor frequency in barplot
-***Sort categorical variables by factor frequency in piechart
+* Auto-detect the auto generated time features as categorical or numerical
+* Sort categorical variables by factor frequency in barplot
+* Sort categorical variables by factor frequency in piechart
 
 **Enhanced features**
 *** Updated the generated html report file path to make it work in R tools for Visual Studio
