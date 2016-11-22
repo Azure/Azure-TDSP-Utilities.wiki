@@ -1,5 +1,4 @@
-** Date of release **
-
+**Date of release**
   11/23/2016
 
 * Content of release:
