@@ -1,13 +1,10 @@
 **Date of release**
-
   11/23/2016
 
 **Content of release**
-
   Interactive Data Exploration, Analysis, and Reporting (IDEAR) in R
 
 **Released version**
-
   0.11
 
 **Where to get the release**
