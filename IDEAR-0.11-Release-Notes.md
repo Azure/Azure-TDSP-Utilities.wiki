@@ -19,7 +19,7 @@
 * Sort categorical variables by factor frequency in piechart
 
 **Enhanced features**
-* Updated the generated html report file path to make it work in R tools for Visual Studio
+* Updated the generated html report file path to make it work in R Tools for Visual Studio (RTVS)
 * Unified code style
 
 **Related releases**
