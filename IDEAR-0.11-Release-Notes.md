@@ -19,8 +19,8 @@
 * Sort categorical variables by factor frequency in piechart
 
 **Enhanced features**
-*** Updated the generated html report file path to make it work in R tools for Visual Studio
-*** Unified code style
+* Updated the generated html report file path to make it work in R tools for Visual Studio
+* Unified code style
 
 **Related releases**
 * TDSP Project Template:
