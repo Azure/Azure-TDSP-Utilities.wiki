@@ -15,7 +15,7 @@
         DateTimeColumns: 
         TimeStamp: "%Y-%m-%d %H:%M:%S"  
 * Auto-detect the type of generated time features (categorical or numerical)
-* Sort categorical variables by factor frequency in barplot
+* Visualize categorical variables in respect of factor in barplot
 * Sort categorical variables by factor frequency in piechart
 
 **Enhanced features**
