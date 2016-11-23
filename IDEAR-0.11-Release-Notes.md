@@ -11,7 +11,7 @@
 * [https://github.com/Azure/Azure-TDSP-Utilities/tree/master/DataScienceUtilities/DataReport-Utils](https://github.com/Azure/Azure-TDSP-Utilities/tree/master/DataScienceUtilities/DataReport-Utils )
 
 **New features**
-* Generate time features automatically (year, month, day, day of week etc.) for DataTime columns in the dataset. You need to annotate the DateTime column in yaml file with a new entry _DateTimeColumns_. For example:
+* Generate time features automatically (year, month, day, day of week etc.) for DataTime columns in the dataset. You need to annotate the DateTime column in yaml file with a new entry _DateTimeColumns_. For example, 
         DateTimeColumns: 
         TimeStamp: "%Y-%m-%d %H:%M:%S"  
 * Auto-detect the type of generated time features (categorical or numerical)
